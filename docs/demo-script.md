@@ -1,6 +1,6 @@
 # DairyFlow Demo Script — ~5 minutes (Loom)
 
-Record your screen + voice. Keep it natural; speak slowly. Before recording: open the app (or deployed URL), clear site data for a fresh demo, and set Loom visibility to **Anyone with the link** afterwards.
+Record your screen + voice. Keep it natural; speak slowly. **Open https://di-sprint-lavanya.vercel.app/ in a fresh incognito window first** (demo data is stored per-browser). Before recording: set Loom visibility to **Anyone with the link** afterwards.
 
 ---
 

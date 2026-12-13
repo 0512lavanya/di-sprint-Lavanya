@@ -12,7 +12,7 @@
 - [x] README.md in repo root
 - [x] pitch.pdf in repo root — exactly 3 slides, 16:9
 - [x] Application source code
-- [ ] **Verified live deployment URL** — see `docs/deployment-guide.md` (needs your Vercel/Netlify account)
+- [x] **Verified live deployment URL** — https://di-sprint-lavanya.vercel.app/ (returns 200; SPA routes verified)
 - [x] Before/after business calculations (docs/business-impact.md + /impact page)
 - [x] Five-minute Loom script (docs/demo-script.md)
 - [x] Interview preparation guide (docs/interview-preparation.md — 30 Q&A + 8 live exercises)

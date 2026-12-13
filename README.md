@@ -44,9 +44,12 @@ A customer pause instantly updates the delivery schedule **and** the billing cal
 
 ## 4. Live application
 
-> **Demo mode:** the app runs entirely in the browser (localStorage) with seeded fictional data — no account needed. Pick a role on the landing page.
+**Live demo URL:** https://di-sprint-lavanya.vercel.app/
 
-- **Live URL:** _not yet deployed — see [Deployment](#22-deployment) for steps._
+> **Demo mode:** the app runs entirely in the browser (localStorage) with seeded fictional data — no account needed. Pick a role on the landing page. Data resets if you clear site data or use a fresh incognito window.
+>
+> **Limitation:** demo mode is single-browser only — it is not a connected multi-user production backend. A Supabase backend (schema + RLS + seed) is provided in `supabase/` for that upgrade path.
+
 - Local: `npm run dev` → http://localhost:5173
 
 ## 5. Technology stack
